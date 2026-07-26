@@ -1,0 +1,71 @@
+name: "❓ Consultar sobre el uso"
+description: Pregunta cómo realizar una tarea que no está resuelta en la documentación.
+title: "[Soporte]: "
+labels:
+  - support
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de publicar, busca una respuesta en la [documentación pública](https://github.com/garedesle-commits/miconsulta/blob/main/docs/README.md) y revisa [SUPPORT.md](https://github.com/garedesle-commits/miconsulta/blob/main/SUPPORT.md).
+
+        No incluyas datos de pacientes, información personal, credenciales, tokens ni capturas identificables. Si sospechas de una vulnerabilidad, utiliza el aviso privado descrito en [SECURITY.md](https://github.com/garedesle-commits/miconsulta/blob/main/SECURITY.md).
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Tema de la consulta
+      options:
+        - Cómo realizar una tarea
+        - No entiendo una pantalla o un mensaje
+        - Necesito orientación sobre un flujo
+        - Otro asunto de uso
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Versión de la aplicación
+      description: Indica la versión en la que necesitas ayuda. Si no la conoces, escribe "No lo sé".
+      placeholder: "Ejemplo: 1.1.7"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Dispositivo o plataforma
+      description: Indica el modelo y la versión del sistema, si aplica.
+      placeholder: "Ejemplo: Android 14, Pixel 7a"
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Qué quieres conseguir
+      description: Explica el resultado que intentas obtener.
+      placeholder: "Quiero registrar..."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Qué has probado y qué ocurre
+      description: Describe los pasos realizados, el mensaje visible o el punto en el que necesitas orientación, sin datos reales.
+      placeholder: |
+        1. Abro...
+        2. Selecciono...
+        3. Espero...
+        Resultado o duda: ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Confirmación de privacidad
+      options:
+        - label: He eliminado datos personales, clínicos, credenciales y tokens.
+          required: true
+        - label: He buscado primero en la documentación y no he encontrado una respuesta suficiente.
+          required: true
+        - label: He comprobado que no existe una Issue abierta para la misma consulta.
+          required: true

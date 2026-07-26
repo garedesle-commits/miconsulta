@@ -8,7 +8,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Gracias por tu propuesta. No incluyas datos de pacientes, información personal, credenciales ni contenido privado.
+        Gracias por tu propuesta. Antes de enviarla, revisa [qué es Mi Consulta y cuáles son sus límites](https://github.com/garedesle-commits/miconsulta/blob/main/docs/primeros-pasos/que-es-mi-consulta.md). Una propuesta puede ser recibida y estudiada sin que eso implique que vaya a implementarse.
+
+        No incluyas datos de pacientes, información personal, credenciales ni contenido privado. Si sospechas de una vulnerabilidad, cancela este formulario y utiliza [SECURITY.md](https://github.com/garedesle-commits/miconsulta/blob/main/SECURITY.md).
   - type: textarea
     id: problem
     attributes:

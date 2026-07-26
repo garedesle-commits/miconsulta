@@ -10,7 +10,7 @@ body:
       value: |
         Gracias por ayudar a mejorar Mi Consulta. No incluyas datos de pacientes, credenciales, tokens ni capturas identificables.
 
-        Si sospechas de una vulnerabilidad, cancela este formulario y sigue [SECURITY.md](https://github.com/garedesle-commits/miconsulta/blob/main/SECURITY.md).
+        Este formulario es solo para fallos reproducibles. Para una duda de uso, utiliza [Consultar sobre el uso](https://github.com/garedesle-commits/miconsulta/issues/new/choose). Si sospechas de una vulnerabilidad, cancela este formulario y sigue [SECURITY.md](https://github.com/garedesle-commits/miconsulta/blob/main/SECURITY.md).
   - type: input
     id: app-version
     attributes:

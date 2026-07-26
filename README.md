@@ -61,7 +61,10 @@ contenido de soporte aprobado.
 Las Issues libres están deshabilitadas. Usa el formulario que corresponda:
 
 - [Reportar un bug](../../issues/new?template=bug_report.yml)
+- [Consultar sobre el uso](../../issues/new?template=support_question.yml)
 - [Proponer una mejora](../../issues/new?template=feature_request.yml)
+
+Para una vulnerabilidad, no abras una Issue pública: sigue [`SECURITY.md`](SECURITY.md) y utiliza el aviso privado de GitHub.
 
 Antes de abrir una Issue, consulta [`Solucionar problemas`](docs/solucionar-problemas/README.md) y [`SUPPORT.md`](SUPPORT.md).
 

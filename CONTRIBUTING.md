@@ -12,6 +12,7 @@ La vía principal para colaborar es mejorar la documentación o abrir una Issue 
 
 - Las Issues libres están deshabilitadas.
 - Usa el formulario de bug para problemas existentes.
+- Usa el formulario de soporte para dudas de uso que no resuelva la documentación.
 - Usa el formulario de mejora para propuestas nuevas.
 - Mantén un único asunto por Issue.
 - No publiques vulnerabilidades: sigue [`SECURITY.md`](SECURITY.md).

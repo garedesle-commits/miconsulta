@@ -1,0 +1,58 @@
+name: "💡 Proponer una mejora"
+description: Propón una mejora concreta para Mi Consulta o su documentación.
+title: "[Mejora]: "
+labels:
+  - enhancement
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por tu propuesta. No incluyas datos de pacientes, información personal, credenciales ni contenido privado.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema que quieres resolver
+      description: Explica la necesidad o dificultad actual.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta
+      description: Describe el cambio que te gustaría ver.
+    validations:
+      required: true
+  - type: textarea
+    id: users
+    attributes:
+      label: Personas beneficiadas
+      description: ¿A quién ayudaría y en qué situación?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Indica si ya existe alguna solución alternativa.
+    validations:
+      required: false
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impacto esperado
+      options:
+        - Alto
+        - Medio
+        - Bajo
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Confirmación de privacidad
+      options:
+        - label: He eliminado datos personales, clínicos, credenciales y tokens.
+          required: true
+        - label: He comprobado que no existe una propuesta abierta para el mismo asunto.
+          required: true

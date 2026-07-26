@@ -1,0 +1,80 @@
+name: "🐞 Reportar un bug"
+description: Reporta un comportamiento incorrecto o un fallo reproducible.
+title: "[Bug]: "
+labels:
+  - bug
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar Mi Consulta. No incluyas datos de pacientes, credenciales, tokens ni capturas identificables.
+
+        Si sospechas de una vulnerabilidad, cancela este formulario y sigue [SECURITY.md](https://github.com/garedesle-commits/miconsulta/blob/main/SECURITY.md).
+  - type: input
+    id: app-version
+    attributes:
+      label: Versión de la aplicación
+      description: Indica la versión en la que ocurre el problema.
+      placeholder: "Ejemplo: 1.1.7"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Dispositivo o plataforma
+      description: Indica el modelo y la versión del sistema, si aplica.
+      placeholder: "Ejemplo: Android 14, Pixel 7a"
+    validations:
+      required: true
+  - type: dropdown
+    id: reproducibility
+    attributes:
+      label: Reproducibilidad
+      options:
+        - Siempre
+        - A veces
+        - No lo sé
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      description: Describe los pasos mínimos, sin usar datos reales.
+      placeholder: |
+        1. Abro...
+        2. Selecciono...
+        3. Pulso...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado
+      description: ¿Qué debería haber ocurrido?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Resultado observado
+      description: ¿Qué ocurrió realmente? Incluye mensajes de error si son relevantes, sin secretos.
+    validations:
+      required: true
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Contexto adicional
+      description: Añade información útil que no encaje en los campos anteriores.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Confirmación de privacidad
+      options:
+        - label: He eliminado datos personales, clínicos, credenciales y tokens.
+          required: true
+        - label: He comprobado que no existe una Issue abierta para el mismo problema.
+          required: true

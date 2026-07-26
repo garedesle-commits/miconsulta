@@ -1,0 +1,5 @@
+# Backlog de trabajo local: no publicar en el repositorio de soporte.
+/docs/backlog/
+
+# Decisiones internas y ADRs: no publicar en el repositorio de soporte.
+/docs/adr/

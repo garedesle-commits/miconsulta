@@ -1,8 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Reportar una vulnerabilidad de seguridad
-    url: https://github.com/garedesle-commits/miconsulta/security/advisories/new
-    about: Usa un aviso privado de seguridad; no publiques vulnerabilidades en una Issue.
   - name: Consultar la documentación y el soporte
     url: https://github.com/garedesle-commits/miconsulta/blob/main/SUPPORT.md
     about: Revisa las instrucciones antes de abrir una Issue.

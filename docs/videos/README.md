@@ -2,14 +2,16 @@
 
 Esta sección enlaza tutoriales publicados en el canal de YouTube de Mi Consulta.
 
-## Criterios
+## Canal y playlist de soporte
 
-- Cada vídeo debe tener objetivo, versión, plataforma y fecha de revisión.
-- Las grabaciones deben usar datos completamente sintéticos.
-- No deben aparecer pacientes, clínicas reales, documentos, contraseñas ni tokens.
-- Los vídeos generales deben mantenerse independientes de una versión cuando sea posible.
-- Los vídeos específicos de una versión deben enlazarse desde su nota de release.
+- [Canal `miconsulta-apk`](https://youtube.com/@miconsulta-apk).
+- [Playlist Mi Consulta — Tutoriales y soporte](https://www.youtube.com/playlist?list=PLJ68Or78qQTQ).
+
+La playlist contiene tutoriales de soporte publicados. No se añaden vídeos de
+prueba, personales o internos.
 
 ## Índice
 
-Los vídeos publicados se listan aquí junto con su plataforma y fecha de revisión. Se referencian desde las guías correspondientes y no se almacenan archivos multimedia en este repositorio.
+Consulta el [índice de vídeos](indice.md) para encontrar cada tutorial junto con su
+guía relacionada, plataforma, duración y fecha de revisión. No se almacenan
+archivos multimedia en este repositorio.

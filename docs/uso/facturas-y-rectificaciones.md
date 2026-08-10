@@ -1,6 +1,6 @@
 # Emitir y rectificar facturas locales
 
-Última revisión: 26 de julio de 2026.
+Última revisión: 10 de agosto de 2026.
 
 Mi Consulta permite preparar y registrar facturas en el dispositivo. Este flujo es local: la aplicación no envía la factura a la Agencia Tributaria ni muestra una aceptación oficial de la AEAT. La persona que utiliza la aplicación debe revisar sus obligaciones y conservar los documentos según corresponda.
 
@@ -20,7 +20,7 @@ Si falta algún dato, la pantalla de revisión informa de que la configuración 
 1. Abre **Facturación** y entra en **Nueva factura**.
 2. Selecciona una clínica y el período de trabajo. La aplicación muestra las actividades de esa clínica que todavía no están vinculadas a una factura y no se han marcado como no facturables.
 3. Revisa las actividades incluidas. Puedes quitar actividades individuales o seleccionar todas las actividades elegibles del período.
-4. Pulsa **Revisar factura**. Comprueba la destinataria, las líneas y los importes de base imponible, IVA, retención de IRPF y total a cobrar.
+4. Pulsa **Revisar factura**. Comprueba la destinataria, las líneas y los importes de base imponible, IVA, retención de IRPF y total a cobrar. Si necesitas usar otra base, puedes ajustarla antes de emitir.
 5. Si los datos son correctos, pulsa **Emitir factura** y confirma la operación.
 
 Mientras seleccionas y revisas las actividades estás preparando la operación. La factura no entra en el registro local ni consume numeración hasta que confirmas **Emitir factura**.
@@ -34,6 +34,17 @@ Al confirmar:
 
 La emisión se realiza en una operación local para evitar que quede una factura guardada sin su numeración o que una misma actividad se facture dos veces.
 
+## Ajustar la base imponible antes de emitir
+
+En la pantalla **Comprueba la factura**, la aplicación muestra la base calculada a partir de las actividades seleccionadas. Si necesitas aplicar otra base a esa factura ordinaria:
+
+1. Pulsa **Ajustar base imponible**.
+2. Introduce la base ajustada en euros, con un máximo de dos decimales.
+3. Pulsa **Aplicar base** y revisa los importes recalculados.
+4. Comprueba la base, el IVA, la retención de IRPF y el total a percibir antes de pulsar **Emitir factura**.
+
+La factura conserva la base calculada y, cuando existe, la relación con la base ajustada. El ajuste recalcula IVA, IRPF y total, pero no modifica las actividades originales ni sus importes.
+
 ## Revisar una factura emitida
 
 En **Facturación** puedes abrir una factura del registro local para consultar:
@@ -41,6 +52,7 @@ En **Facturación** puedes abrir una factura del registro local para consultar:
 - identificador, fecha y tipo de factura;
 - emisor y destinataria;
 - conceptos e importes;
+- el periodo de servicio mostrado por mes y año, o por un intervalo de meses y años;
 - base imponible, IVA, retención y total;
 - referencia de la factura corregida, si es rectificativa.
 
@@ -49,6 +61,8 @@ La vista también identifica el documento como local y permite consultar su regi
 ## Guardar el PDF
 
 Desde el detalle de una factura emitida, pulsa **Guardar PDF**. La aplicación genera el documento bajo demanda y prepara un archivo con el identificador de la factura como nombre.
+
+Si la factura tiene una base ajustada, antes de generar el archivo podrás elegir entre **Base calculada** y **Base ajustada**. La elección solo afecta a ese PDF: IVA, IRPF y total se recalculan según la base elegida, mientras la factura local conserva sus valores.
 
 El PDF no se conserva automáticamente dentro de Mi Consulta. Guarda el archivo en una ubicación que controles y establece tu propia política de copias, acceso y conservación. Si necesitas enviarlo o compartirlo, hazlo después desde el sistema de archivos o la aplicación que utilices para custodiarlo.
 

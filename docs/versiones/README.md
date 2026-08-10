@@ -6,6 +6,7 @@ Esta sección contiene las notas públicas de cada versión de Mi Consulta.
 
 | Versión | Fecha | Estado | Nota pública |
 |---|---|---|---|
+| [1.2.0](1.2.0.md) | 2026-08-10 | Disponible | Ajuste de facturas, concepto por periodo y total en Excel |
 | [1.1.7](1.1.7.md) | 2026-07-26 | Disponible | Corrección del cálculo de facturas por clínica |
 
 Las versiones anteriores forman parte del historial del producto, pero todavía

@@ -4,7 +4,7 @@
 |---|---|
 | Ámbito | Crear y restaurar copias locales, y exportar datos para consulta. |
 | Plataforma | Android y web/PWA. |
-| Última revisión | 2026-07-26 |
+| Última revisión | 2026-08-10 |
 | Objetivo | Conservar los datos locales y elegir conscientemente qué archivo se genera y dónde se guarda. |
 
 ## Idea principal
@@ -18,6 +18,10 @@ fuera de ella pueden dejar de estar disponibles.
 Una copia manual no sustituye a una política de conservación. Guarda las copias
 que necesites en un destino protegido y comprueba de vez en cuando que puedes
 abrir una copia de prueba.
+
+Las copias incluyen las facturas locales y, cuando existe, la relación entre la
+base calculada y la base ajustada. Los PDF, Excel y CSV que guardes siguen siendo
+archivos externos y deben custodiarse por separado.
 
 ## Qué acción necesitas
 
@@ -142,6 +146,10 @@ exportación.
 En formato Excel se genera un libro con los registros. En formato CSV se
 genera un archivo de registros. El nombre incluye la fecha de generación, pero
 el archivo sigue conteniendo información que puede ser personal o profesional.
+
+El Excel preparado desde **Registro** añade una fila **TOTAL** al final con la
+suma de las actividades elegibles del filtro. No es una actividad adicional y
+queda fuera del filtro del archivo.
 
 ### Resúmenes calculados
 

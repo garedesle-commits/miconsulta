@@ -4,7 +4,7 @@
 |---|---|
 | Ámbito | Alta, consulta, edición, eliminación y preparación de exportaciones desde Registro. |
 | Plataforma | Android y web/PWA. |
-| Última revisión | 2026-07-26 |
+| Última revisión | 2026-08-10 |
 | Objetivo | Mantener la actividad organizada y encontrar cada registro sin introducir información innecesaria. |
 
 ## Antes de registrar
@@ -96,6 +96,8 @@ El botón **Preparar Excel** está en la cabecera de Registro. Sirve para prepar
 
 El Excel preparado desde Registro incluye las columnas **N.**, **Fecha**, **Clínica**, **Paciente**, **Tratamiento** e **Importe**. Solo incorpora actividades de la clínica y periodo seleccionados que todavía no tienen factura asociada y no están marcadas como no facturables. No incluye laboratorio, base, mi factura ni notas.
 
+Al final del archivo aparece una fila **TOTAL** con la suma numérica de los importes incluidos. Está redondeada a dos decimales, no representa una actividad adicional y queda fuera del filtro para permanecer visible.
+
 El archivo sigue conteniendo nombres de pacientes, por lo que no es anónimo. Guárdalo en un destino protegido y no lo adjuntes a una Issue pública.
 
 ### Cuando no hay actividades para preparar
@@ -106,7 +108,7 @@ El selector muestra **No hay actividades pendientes de facturar en este periodo*
 
 | Acción | Dónde está | Contenido | Para qué sirve |
 |---|---|---|---|
-| Excel preparado desde Registro | **Registro > Preparar Excel** | Actividades pendientes de una clínica y periodo; incluye paciente, tratamiento e importe. | Revisar o preparar el trabajo de una clínica. |
+| Excel preparado desde Registro | **Registro > Preparar Excel** | Actividades pendientes de una clínica y periodo; incluye paciente, tratamiento, importe y una fila **TOTAL**. | Revisar o preparar el trabajo de una clínica. |
 | Exportación detallada | **Ajustes > Importar/Exportar > Exportar para consultar > Registros detallados** | Todos los registros; puede incluir fecha, clínica, paciente, tratamiento, importe, laboratorio, base, mi factura y observaciones. | Consultar los datos completos en Excel o CSV. |
 | Copia de seguridad | **Ajustes > Importar/Exportar > Copia de seguridad** | Datos necesarios para conservar o restaurar la instalación. | Recuperar o trasladar los datos locales. No es un informe. |
 

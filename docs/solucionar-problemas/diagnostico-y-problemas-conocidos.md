@@ -4,7 +4,7 @@
 |---|---|
 | Ámbito | Diagnóstico de incidencias habituales de Mi Consulta. |
 | Plataforma | Android y web/PWA. |
-| Última revisión | 2026-07-26 |
+| Última revisión | 2026-08-12 |
 | Objetivo | Resolver problemas repetibles con pasos seguros antes de abrir una Issue. |
 
 ## Antes de hacer cambios
@@ -30,6 +30,8 @@ No uses datos reales de pacientes para intentar reproducir un problema. Para ped
 | La aplicación vuelve al inicio de configuración | Se abrió otra instalación, otro perfil del navegador o se perdió el almacenamiento local | Comprueba el dispositivo, el perfil del navegador y la instalación utilizada. No completes una instalación nueva con datos reales ni borres la instalación anterior. |
 | Faltan datos después de navegar o recargar | La pantalla todavía está cargando, se está usando otro dispositivo/perfil o el almacenamiento local no está disponible | Cierra y abre de nuevo. Comprueba que estás en la misma instalación. Si aparece una pantalla de recuperación de datos, pulsa **Reintentar**; la aplicación indica que los datos originales no se han eliminado. |
 | El PIN bloquea la entrada | El bloqueo local está activo o el PIN introducido no coincide | Introduce el PIN configurado y revisa [PIN, privacidad y borrado local](../datos-y-privacidad/pin-privacidad-y-borrado-local.md). No publiques el PIN. |
+| El dashboard muestra un aviso sobre una clínica | Falta el porcentaje personal de una clínica con actividad | Pulsa **Revisar datos fiscales**, completa el porcentaje de la clínica indicada y vuelve a Inicio. |
+| No puedes preparar una factura para una clínica | Falta un requisito común o un dato fiscal de la clínica elegida | Revisa el motivo enlazado desde Facturación fiscal. Otra clínica puede estar lista aunque esta tenga datos pendientes. |
 
 Si el problema puede provocar pérdida de datos, detente después de crear la copia y no continúes probando acciones destructivas.
 
@@ -110,6 +112,8 @@ Si **Emitir factura** aparece bloqueado o la pantalla indica que falta configura
 Si tienes dudas sobre IVA, exención, IRPF o los datos de una clínica, consulta a tu asesoría. No inventes valores fiscales para desbloquear la pantalla.
 
 Si no aparecen trabajos para facturar, revisa la clínica, el período seleccionado y que las actividades no estén ya facturadas o marcadas como no facturables. Si una factura ya fue emitida, no se edita ni se elimina; la corrección se realiza mediante una factura rectificativa cuando el flujo lo permita.
+
+Si una clínica no está disponible para emitir, revisa el estado y el motivo concreto mostrado para esa clínica. Los requisitos comunes —por ejemplo, la regla fiscal o la numeración del año— afectan a todas las clínicas; los datos fiscales y el porcentaje pueden afectar solo a la clínica seleccionada.
 
 Si la factura se ha emitido pero no puedes guardar el PDF, conserva el registro local y vuelve a intentar la exportación desde su detalle. El PDF se genera bajo demanda y no se guarda automáticamente dentro de la aplicación.
 

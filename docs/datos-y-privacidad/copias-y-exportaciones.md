@@ -4,7 +4,7 @@
 |---|---|
 | Ámbito | Crear y restaurar copias locales, y exportar datos para consulta. |
 | Plataforma | Android y web/PWA. |
-| Última revisión | 2026-08-10 |
+| Última revisión | 2026-08-12 |
 | Objetivo | Conservar los datos locales y elegir conscientemente qué archivo se genera y dónde se guarda. |
 
 ## Idea principal
@@ -20,8 +20,10 @@ que necesites en un destino protegido y comprueba de vez en cuando que puedes
 abrir una copia de prueba.
 
 Las copias incluyen las facturas locales y, cuando existe, la relación entre la
-base calculada y la base ajustada. Los PDF, Excel y CSV que guardes siguen siendo
-archivos externos y deben custodiarse por separado.
+base calculada y la base ajustada. También pueden contener la identidad
+profesional y los datos para cobrar guardados para facturas nuevas, incluido el
+IBAN. Los PDF, Excel y CSV que guardes siguen siendo archivos externos y deben
+custodiarse por separado.
 
 ## Qué acción necesitas
 
@@ -163,8 +165,9 @@ conjunto de datos necesario para restaurar la aplicación.
 
 ## Privacidad y custodia
 
-Los nombres de pacientes, tratamientos, observaciones, importes, facturas y
-configuración fiscal pueden ser información personal o profesional sensible.
+Los nombres de pacientes, tratamientos, observaciones, importes, facturas,
+IBAN y configuración fiscal pueden ser información personal o profesional
+sensible.
 
 - No adjuntes copias JSON, Excel, CSV, PDF ni capturas identificables a una
   Issue pública.

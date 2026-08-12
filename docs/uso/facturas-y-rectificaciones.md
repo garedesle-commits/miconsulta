@@ -1,24 +1,26 @@
 # Emitir y rectificar facturas locales
 
-Última revisión: 10 de agosto de 2026.
+Última revisión: 12 de agosto de 2026.
 
 Mi Consulta permite preparar y registrar facturas en el dispositivo. Este flujo es local: la aplicación no envía la factura a la Agencia Tributaria ni muestra una aceptación oficial de la AEAT. La persona que utiliza la aplicación debe revisar sus obligaciones y conservar los documentos según corresponda.
 
 ## Antes de empezar
 
-Completa la [configuración fiscal local](configuracion-fiscal-local.md) antes de intentar emitir una factura. Debe estar disponible la configuración aplicable para:
+Completa la [configuración fiscal local](configuracion-fiscal-local.md) antes de intentar emitir una factura. Deben estar disponibles los requisitos comunes y el perfil de la clínica elegida:
 
 - los datos de la persona o entidad emisora;
 - la clínica que figurará como destinataria;
 - el tratamiento fiscal y la retención;
 - la serie ordinaria del año de la factura.
 
-Si falta algún dato, la pantalla de revisión informa de que la configuración fiscal debe completarse y ofrece abrir sus ajustes.
+La identidad profesional y los datos para cobrar son opcionales. Solo se incorporan a facturas nuevas si se activan en **Facturación fiscal**.
+
+Si falta un requisito común o un dato de la clínica elegida, la pantalla informa del motivo concreto y ofrece abrir directamente el bloque correspondiente. Que otra clínica tenga datos pendientes no impide facturar una clínica que sí esté preparada.
 
 ## Emitir una factura ordinaria
 
 1. Abre **Facturación** y entra en **Nueva factura**.
-2. Selecciona una clínica y el período de trabajo. La aplicación muestra las actividades de esa clínica que todavía no están vinculadas a una factura y no se han marcado como no facturables.
+2. Selecciona una clínica y el período de trabajo. La aplicación muestra las actividades de esa clínica que todavía no están vinculadas a una factura y no se han marcado como no facturables. Solo podrás continuar si los requisitos comunes y los de esa clínica están completos.
 3. Revisa las actividades incluidas. Puedes quitar actividades individuales o seleccionar todas las actividades elegibles del período.
 4. Pulsa **Revisar factura**. Comprueba la destinataria, las líneas y los importes de base imponible, IVA, retención de IRPF y total a cobrar. Si necesitas usar otra base, puedes ajustarla antes de emitir.
 5. Si los datos son correctos, pulsa **Emitir factura** y confirma la operación.
@@ -55,6 +57,8 @@ En **Facturación** puedes abrir una factura del registro local para consultar:
 - el periodo de servicio mostrado por mes y año, o por un intervalo de meses y años;
 - base imponible, IVA, retención y total;
 - referencia de la factura corregida, si es rectificativa.
+
+Si se activaron datos opcionales al emitir, la factura conserva una instantánea de la identidad profesional y de los datos para cobrar que aparecerán en la vista previa y el PDF. Cambiar posteriormente la configuración no modifica esa factura ya emitida.
 
 La vista también identifica el documento como local y permite consultar su registro técnico mediante **Ver registro**. Ese registro técnico ayuda a identificar la factura en el dispositivo; no equivale a una validación o aceptación de la AEAT.
 

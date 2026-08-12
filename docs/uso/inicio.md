@@ -4,16 +4,18 @@
 |---|---|
 | Ámbito | Indicadores de Inicio, filtros, evolución diaria y actividad reciente. |
 | Plataforma | Android y web/PWA. |
-| Última revisión | 2026-07-26 |
-| Objetivo | Interpretar las cifras del periodo seleccionado sin confundir actividad, facturación o factura personal. |
+| Última revisión | 2026-08-12 |
+| Objetivo | Consultar la actividad por mes, año o periodo personalizado sin confundir los indicadores ni la factura personal. |
 
 ## Qué muestra Inicio
 
 Inicio ofrece una vista resumida de los registros locales. Incluye:
 
-- filtros de fechas y clínica;
+- selector de **Mes actual**, **Año actual** o **Personalizado**;
+- filtro de clínica;
 - cinco indicadores del periodo;
-- una evolución diaria de la facturación;
+- una evolución diaria o mensual según el periodo;
+- un desglose anual por clínica cuando consultas **Año actual**;
 - hasta tres registros recientes del periodo;
 - un acceso para crear un registro o ver toda la actividad.
 
@@ -23,8 +25,8 @@ Las cifras se calculan en el dispositivo a partir de los registros y la configur
 
 | Indicador | Qué significa |
 |---|---|
-| **Pacientes** | Número de registros de actividad que tienen un paciente informado. No es un recuento de personas únicas: si una misma persona aparece en varias actividades, cada registro cuenta. |
-| **Facturación** | Suma de los importes de las actividades incluidas en el periodo y clínica seleccionados. |
+| **Actividades** | Número de registros de actividad que tienen un paciente informado. No es un recuento de personas únicas: si una misma persona aparece en varias actividades, cada registro cuenta. |
+| **Importe registrado** | Suma de los importes de las actividades incluidas en el periodo y clínica seleccionados. |
 | **Laboratorio** | Suma de los costes de laboratorio registrados. Las actividades sin coste de laboratorio aportan cero. |
 | **Base** | Facturación menos laboratorio. Es una cifra calculada para el flujo local de la aplicación. |
 | **Mi factura** | Estimación de la parte personal: base multiplicada por el porcentaje configurado para cada clínica. No es una factura emitida ni asesoramiento fiscal. |
@@ -33,19 +35,26 @@ Los importes se muestran en euros y se redondean a dos decimales. Comprueba en *
 
 ## Cambiar el periodo y la clínica
 
-1. En **Desde**, selecciona el primer día que quieras consultar.
-2. En **Hasta**, selecciona el último día.
-3. Elige **Todas** para combinar las clínicas o selecciona una clínica concreta.
+1. Elige **Mes actual** para consultar el mes en curso.
+2. Elige **Año actual** para consultar del 1 de enero al 31 de diciembre y ver la evolución mensual.
+3. Elige **Personalizado** si necesitas introducir **Desde** y **Hasta**.
+4. Elige **Todas** para combinar las clínicas o selecciona una clínica concreta.
 
-El intervalo incluye ambos días. Al abrir Inicio, el periodo propuesto es el mes actual. Si cambias de mes, las cifras, el gráfico y los registros recientes se recalculan con el nuevo periodo.
+El intervalo personalizado incluye ambos días. Los periodos de hasta 31 días muestran una evolución diaria; los periodos más largos muestran una evolución mensual. Las cifras, el gráfico y los registros recientes se recalculan al cambiar el periodo o la clínica.
+
+Cuando eliges una clínica, Inicio muestra también el porcentaje configurado para calcular **Mi factura**. Si una clínica con actividad no tiene porcentaje, aparece un aviso con un enlace para revisar sus datos fiscales.
 
 ### Si no hay actividad
 
 El gráfico muestra **Sin actividad en este periodo** cuando no hay registros que cumplan las fechas y la clínica seleccionadas. Revisa el intervalo y la clínica; después confirma que el registro tiene un paciente informado. Los registros sin paciente no participan en los indicadores ni en los resúmenes.
 
-## Evolución diaria y últimos registros
+## Evolución y desglose por clínica
 
-La tarjeta **Evolución diaria** muestra hasta siete fechas con actividad dentro del periodo elegido, ordenadas de la más antigua a la más reciente. Sirve para observar la tendencia de facturación, no para sustituir el resumen diario ni mostrar todos los días sin actividad.
+La tarjeta de evolución muestra **Evolución diaria** o **Evolución mensual** según el periodo elegido. Cada punto representa el importe registrado y el número de actividades de ese día o mes. Pulsa una barra para consultar su periodo, importe y actividades.
+
+Con **Año actual**, aparece **Desglose por clínica** con actividades, importe registrado, base, laboratorio y **Mi factura** de cada clínica que tenga actividad. El enlace **Ver resumen mensual** abre el detalle mensual.
+
+## Últimos registros
 
 La sección **Últimos registros** presenta una muestra de hasta tres actividades del mismo periodo y clínica. Pulsa **Ver todos** para abrir [Registro de actividad](registro-de-actividad.md) y buscar o filtrar el conjunto completo.
 
